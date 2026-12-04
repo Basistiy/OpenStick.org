@@ -3,6 +3,8 @@ title: 4G SMS to Telegram Gateway Bot on OpenStick (MSM8916 Linux)
 description: How to build a private, self-contained 4G SMS forwarder bot for Telegram and Discord using Qualcomm MSM8916 modems running Debian Linux.
 ---
 
+import Flow from '../../../components/Flow.astro';
+
 One of the most practical and popular uses for an MSM8916 modem is creating a **private SMS gateway**. 
 
 Because the dongle contains a native cellular baseband and runs full Linux, it can intercept incoming SMS messages (such as bank 2FA codes, service registrations, or alerts) and instantly forward them to a Telegram group or Discord webhook.
@@ -11,12 +13,15 @@ Because the dongle contains a native cellular baseband and runs full Linux, it c
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Cellular["Incoming SMS<br/>(4G Baseband)"] --> MM["ModemManager<br/>(QMI / DBus)"]
-    MM --> Bot["Python Forwarder Script<br/>(Systemd Service)"]
-    Bot --> TG["Telegram Bot API<br/>(Your Smartphone)"]
-```
+<Flow
+  label="How an incoming SMS reaches Telegram"
+  steps={[
+    { title: 'Incoming SMS', detail: '4G baseband' },
+    { title: 'ModemManager', detail: 'QMI / D-Bus' },
+    { title: 'Python forwarder', detail: 'systemd service' },
+    { title: 'Telegram Bot API', detail: 'your phone' },
+  ]}
+/>
 
 ---
 
