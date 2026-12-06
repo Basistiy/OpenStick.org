@@ -4,6 +4,7 @@ description: "Step-by-step OpenStick (Open Stick) tutorial: flash Debian Linux o
 ---
 
 import VideoEmbed from '../../../components/VideoEmbed.astro';
+import Flow from '../../../components/Flow.astro';
 
 Welcome to the **OpenStick** (also searched as **Open Stick**) community! This quick start guide walks you through transforming a stock Qualcomm Snapdragon 410 (**MSM8916**) 4G LTE USB modem (`UZ801`, `UFI001B`, `UFI001C`, `UFI003`, `HMUF02-V05`, `SP970`, or `HM-MIFIB`) into a full 64-bit **Debian GNU/Linux** computer and 4G router.
 
@@ -36,12 +37,15 @@ Don't have a 4G USB modem yet? Check the **[Community Hardware Buying Guide & Ve
 
 ## The 4-Step Road to Linux
 
-```mermaid
-flowchart LR
-    Step1["1. Identify Board<br/>(Check eMMC vs NAND)"] --> Step2["2. Backup Partitions<br/>(Save IMEI & QCN)"]
-    Step2 --> Step3["3. Flash LK2ND<br/>(Secondary Bootloader)"]
-    Step3 --> Step4["4. Install OS<br/>(Debian / postmarketOS / OpenWrt)"]
-```
+<Flow
+  label="The four steps to install Linux on an OpenStick"
+  steps={[
+    { title: '1. Identify board', detail: 'Check eMMC vs NAND' },
+    { title: '2. Back up partitions', detail: 'Save IMEI & QCN' },
+    { title: '3. Flash lk2nd', detail: 'Secondary bootloader' },
+    { title: '4. Install OS', detail: 'Debian / postmarketOS / OpenWrt' },
+  ]}
+/>
 
 ### Step 1: Identify Your Hardware
 Before plugging in your device or flashing any images, pop open the plastic snap-on cover and inspect the circuit board:

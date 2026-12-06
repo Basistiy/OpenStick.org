@@ -200,25 +200,22 @@ Upgrading a cheap €20 4G LTE USB modem powered by Qualcomm Snapdragon 410 (MSM
 
 ---
 
-## 6. Bilibili Community Video Showcase
-
-For community members following tutorials on Bilibili, our responsive video player also supports direct Bilibili embeds:
-
-```mdx
-import VideoEmbed from '../../../components/VideoEmbed.astro';
-
-<VideoEmbed
-  platform="bilibili"
-  id="BV1xx411c7mD"
-  title="MSM8916 OpenStick Flashing Tutorial on Bilibili"
-/>
-```
-
----
-
 ## How to Add Your Video to this Library
 
 We welcome community video creators! To add your video:
 1. Open this page in GitHub by clicking **"Edit this page"** below.
-2. Add a new section with your video's title, a brief summary of what viewers will learn, and the `<VideoEmbed platform="youtube|bilibili" id="..." aspect="16:9|9:16" />` tag.
-3. Submit your pull request!
+2. Add a new section with your video's title and a short summary of what viewers will learn.
+3. Embed the video with the `VideoEmbed` component (it is already imported at the top of this page):
+
+   ```mdx
+   {/* YouTube: the id is the part after ?v= in the URL */}
+   <VideoEmbed platform="youtube" id="YOUTUBE_VIDEO_ID" title="Your video title" />
+
+   {/* Bilibili: the id is the BV number in the URL, e.g. bilibili.com/video/BVxxxxxxxxxx */}
+   <VideoEmbed platform="bilibili" id="BVxxxxxxxxxx" title="Your video title" />
+
+   {/* Vertical videos such as YouTube Shorts */}
+   <VideoEmbed platform="youtube" id="YOUTUBE_SHORT_ID" aspect="9:16" title="Your video title" />
+   ```
+
+4. Submit your pull request!
