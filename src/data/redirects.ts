@@ -56,6 +56,14 @@ export const redirectLinks: Record<string, RedirectLink> = {
     platform: 'AliExpress',
     silkscreen: 'Not Checked (M9S option)',
   },
+  'hm-mifib-aliexpress-2': {
+    slug: 'hm-mifib-aliexpress-2',
+    target: 'https://www.aliexpress.com/item/1005010541008999.html',
+    title: 'HM-MIFIB 4G WiFi Router with Display (AliExpress - Store 2)',
+    device: 'HM-MIFIB',
+    platform: 'AliExpress',
+    silkscreen: 'HM-MIFIB-v18 (Black European option)',
+  },
   'hm-mifib-allegro': {
     slug: 'hm-mifib-allegro',
     target: 'https://allegro.pl/oferta/kieszonkowy-4g-wifi-mobilny-router-wi-fi-podrozny-hotspot-wifi-router-18100376161?utm_medium=afiliacja&utm_source=ctr_2&utm_campaign=fa0b0be0-b5e4-4e68-90d8-05c146d25a14&utm_content=1aea65e2640b#',
@@ -120,6 +128,14 @@ export const redirectLinks: Record<string, RedirectLink> = {
     platform: 'Amazon UK',
     silkscreen: 'UF003S_V05 / UFI003',
   },
+  'ufi003-ozon-1': {
+    slug: 'ufi003-ozon-1',
+    target: 'https://www.ozon.ru/product/5602416251',
+    title: 'UFI003 4G LTE Wi-Fi USB Modem (Ozon)',
+    device: 'UFI003',
+    platform: 'Ozon',
+    silkscreen: 'UFI003_MB_V02',
+  },
   'dongle-amazon-1': {
     slug: 'dongle-amazon-1',
     target: 'https://www.amazon.co.uk/dp/B0FMXZ94SD',
@@ -127,6 +143,14 @@ export const redirectLinks: Record<string, RedirectLink> = {
     device: 'Generic MSM8916',
     platform: 'Amazon UK',
     silkscreen: 'MSM8916',
+  },
+  'dongle-amazon-2': {
+    slug: 'dongle-amazon-2',
+    target: 'https://www.amazon.co.uk/dp/B0BWFN1N66',
+    title: '4G LTE USB Modem Dongle (Tminny) (Amazon UK)',
+    device: 'Generic MSM8916',
+    platform: 'Amazon UK',
+    silkscreen: 'MSM8916 (silkscreen unknown)',
   },
   'hmuf02-ozon-1': {
     slug: 'hmuf02-ozon-1',
