@@ -124,6 +124,12 @@ export default defineConfig({
           ],
         },
         {
+          label: 'JZ08C (Display & Battery)',
+          items: [
+            { label: 'Overview, Pinouts & Buying', slug: 'boards/jz08c' },
+          ],
+        },
+        {
           label: 'HM-MIFIB (Display & Battery)',
           items: [
             { label: 'Buying Guide & Identification', slug: 'boards/hm-mifib/buying' },
@@ -173,7 +179,6 @@ export default defineConfig({
           items: [
             { label: 'JZ0145 (XiaoXun)', slug: 'boards/jz0145' },
             { label: 'UFI103S', slug: 'boards/ufi103s' },
-            { label: 'JZ08C (H807pro MiFi)', slug: 'boards/jz08c' },
           ],
         },
         {

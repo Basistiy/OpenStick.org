@@ -69,9 +69,11 @@ When removing the battery and inspecting the motherboard:
 - **`HM-MIFIB-V12`** (widely documented)
 - **`HM_MIFIB_V10`**
 - **`MF968_MB_V02`**
-- **`HM-MIFIB v50`** / **`JZ08C_V50`** (`20260602-JZ-10K EU`, sticker `JZ08V50-DDR3-3[T]-XPA`) — updated revision with USB-C, also sold as **H807pro** / **H806**
-- **`JZ08C_V51`** (`JZ08C_V51_20260609 TOP`) — USB-C MiFi router variant
-- **Exterior Casing Model Aliases**: Often stamped as **`MF800B`**, **`MF800B-E`**, or **`H807pro`** on the regulatory sticker.
+- **Exterior Casing Model Aliases**: Often stamped as **`MF800B`** or **`MF800B-E`** on the regulatory sticker.
+
+:::note[Looking for JZ08C / H807pro (USB-C)?]
+The newer USB-C **`JZ08C`** (`JZ08C_V50`, `JZ08C_V51`, `H807pro`) revisions have their own dedicated page. See the [JZ08C / H807pro Guide](/boards/jz08c/).
+:::
 
 Verify that the central processor is marked with the Qualcomm Snapdragon logo and **`MSM8916`**.
 
@@ -99,13 +101,12 @@ The following listings have been confirmed by community members as delivering ge
 | Platform | Listing Link | Confirmed Silkscreen | Verified By | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **AliExpress** | [4G Mobile WiFi Router with Display (Store 1)](/go/hm-mifib-aliexpress-1) | *Not Checked* (M9S option) | *Community* | <Badge text="Confirmed" variant="success" /> |
-| **AliExpress** | [JZ08C 4G MiFi Router](https://www.aliexpress.com/item/1005007205785638.html) | `JZ08C` | *Community* | <Badge text="Community" variant="note" /> |
 | **Allegro** | [Kieszonkowy 4G WiFi Mobilny Router](/go/hm-mifib-allegro) | `HM-MIFIB_V18` | *Community* | <Badge text="Sold Out" variant="note" /> |
-| **Allegro** | [Mobilny Router WiFi 4G LTE SIM](https://allegro.pl/oferta/przenosny-mobilny-router-wifi-4g-lte-wifi-sim-play-plus-t-mobile-orange-18917774623) | `JZ08C_V51` (USB-C) | Gru | <Badge text="Confirmed" variant="success" /> |
 | **Allegro** | [Przenośny Modem Router 4G LTE](https://allegro.pl/oferta/przenosny-modem-router-wifi-4g-lte-karte-sim-150mbps-18363073197) | `MF800B` / `HM-MIFIB_V18` | Marian Neagul | <Badge text="Confirmed" variant="success" /> |
-| **Shopee (VN)** | [Bộ phát wifi H807pro LED](https://shopee.vn/B%E1%BB%99-ph%C3%A1t-wifi-di-%C4%91%E1%BB%99ng-d%C3%B9ng-sim-4G-5G-150Mbps-H806-H807pro-LED-cao-c%E1%BA%A5p-t%E1%BB%91c-%C4%91%E1%BB%99-cao-B%E1%BB%99-ph%C3%A1t-4G-5G-h%E1%BB%97-tr%E1%BB%A3-t%E1%BA%A5t-c%E1%BA%A3-c%C3%A1c-nh%C3%A0-m%E1%BA%A1ng-i.696860216.23671321810) | `JZ08C_V50` (`HM-MIFIB v50`) | Marc Khuong | <Badge text="Confirmed" variant="success" /> |
 | **Amazon UK** | [MF800 4G MiFi Router (2100mAh)](/go/hm-mifib-amazon-1) | `HM-MIFIB_V18` (512M/4G) | C | <Badge text="Confirmed" variant="success" /> |
 | **Amazon UK** | [MF800 4G MiFi Router (3000mAh)](/go/hm-mifib-amazon-2) | `HM-MIFIB_V18` (512M/4G) | C | <Badge text="Confirmed" variant="success" /> |
+
+For USB-C **`JZ08C`** (`JZ08C_V50`, `JZ08C_V51`, `H807pro`) store links, see the [JZ08C Where to Buy section](/boards/jz08c/#where-to-buy).
 
 :::tip[AliExpress Purchase Tip]
 When ordering from the AliExpress listing, ensure you select the **"M9S"** option. Community verification confirms working eMMC storage (3.64 GiB) and Debian compatibility, with approximately ~317MB of usable RAM.
