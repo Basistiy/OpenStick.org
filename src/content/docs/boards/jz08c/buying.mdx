@@ -1,0 +1,90 @@
+---
+title: "JZ08C / JZ08 (H807pro): Buying Guide, Specs & Verified Store Links"
+description: "Buying guide, hardware specifications, silkscreen revisions, and verified store links for JZ08C (JZ08C_V50, JZ08C_V51, H807pro) Qualcomm MSM8916 portable routers."
+---
+
+import { Badge, Card, CardGrid, LinkButton } from '@astrojs/starlight/components';
+import VideoEmbed from '../../../../components/VideoEmbed.astro';
+
+The **JZ08C** (frequently sold under the retail brand name **H807pro** or **H806 / H807pro LED**) is a modern, battery-powered portable 4G LTE MiFi router powered by the Qualcomm Snapdragon 410 (MSM8916).
+
+It is closely related to the HM-MIFIB family and features a **USB Type-C port**, updated power circuitry, and a 1.44-inch color SPI status display.
+
+This board places all chips on one side, with the GPIO, reset pins, and display pins on the other side.
+
+### Video Overview
+
+<VideoEmbed
+  platform="youtube"
+  id="wkS_FfYIELk"
+  aspect="9:16"
+  title="JZ08C / H807pro Overview"
+/>
+
+---
+
+## Hardware Specifications
+
+| Component | Specification |
+| :--- | :--- |
+| **SoC** | Qualcomm Snapdragon 410 (MSM8916) 4x Cortex-A53 @ 1.2 GHz 64-bit |
+| **RAM** | 512 MB LPDDR3 (e.g. `JZ08V50-DDR3`) |
+| **Storage** | 4 GB eMMC 5.0 (BGA chip, SK Hynix `H9TQ32A4GTMC`) |
+| **Display** | 1.44" Color TFT SPI LCD (ST7735S `wx144` or NV3023A `jz05`) |
+| **Battery** | Removable 3.7V / 3.8V Li-ion battery (2100 mAh to 3000 mAh) |
+| **Ports** | **USB Type-C** (power charging and USB gadget data) |
+| **Wireless** | Qualcomm WCN3620 (802.11b/g/n 2.4 GHz + Bluetooth) |
+| **Cellular Modem** | Qualcomm LTE Cat 4 + 3G WCDMA |
+| **SIM Slot** | Standard push-slide Micro-SIM (3FF) slot |
+| **Battery Life** | Tested at **10+ hours** active standby (85% to 20%) with Wi-Fi and LTE enabled |
+
+---
+
+## Known Silkscreen Revisions & Retail Names
+
+<CardGrid>
+  <Card title="JZ08C_V50 (H807pro)" icon="approve-check">
+    **Silkscreen**: `JZ08C_V50_20250930 BOT` / `TOP`<br/>
+    **Board Markings**: `20260602-JZ-10K EU`, sticker `JZ08V50-DDR3-3[T]-XPA`<br/>
+    **Retail Listing**: Sold on Shopee (Vietnam/SE Asia) as *H807pro* or *H806-H807pro-LED*.<br/>
+    **Display**: ST7735S SPI panel. Verified working with OpenStick Debian installer.
+  </Card>
+
+  <Card title="JZ08C_V51" icon="document">
+    **Silkscreen**: `JZ08C_V51_20260609 TOP`<br/>
+    **Retail Listing**: Discovered on European marketplaces (Allegro Poland).<br/>
+    **Hardware**: MSM8916, SK Hynix eMMC, USB-C connector, tactile buttons.
+  </Card>
+
+  <Card title="MF800B / MF800B-E" icon="document">
+    **Casing Model**: Labeled *MF800B, Mobile WiFi 4G LTE* on the rear regulatory label.<br/>
+    Houses an internal `HM-MIFIB-V18` or `JZ08C` board with battery contacts and front screen.
+  </Card>
+</CardGrid>
+
+---
+
+## Community-Verified JZ08C Store Links
+
+The following listings have been confirmed by community members as delivering **JZ08C** hardware:
+
+| Platform | Listing Link | Confirmed Revision | Verified By | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **AliExpress** | [JZ08C 4G MiFi Router](/go/jz08c-aliexpress-1) | `JZ08C` | Eugene | <Badge text="Confirmed" variant="success" /> |
+| **Allegro** | [Mobilny Router WiFi 4G LTE SIM](/go/jz08c-allegro-1) | `JZ08C_V51` (USB-C) | Gru | <Badge text="Confirmed" variant="success" /> |
+| **Shopee (VN)** | [Bộ phát wifi H807pro LED](/go/jz08c-shopee-vn-1) | `JZ08C_V50` (`HM-MIFIB v50`) | Marc Khuong | <Badge text="Confirmed" variant="success" /> |
+
+:::tip[Shopee Purchase Tip]
+For the Shopee / SE Asia listing, select the **"H807pro"** option (confirmed genuine MSM8916 with ST7735S color screen).
+:::
+
+Looking for the **`HM-MIFIB_V18`** board? See the [HM-MIFIB Buying Guide](/boards/hm-mifib/buying/).
+
+<div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem;">
+  <LinkButton href="/buying-guide/" variant="primary" icon="right-arrow">
+    Full Hardware Buying Guide
+  </LinkButton>
+  <LinkButton href="/buying-guide/submit/" variant="secondary" icon="pencil">
+    Submit Your Purchase Link
+  </LinkButton>
+</div>

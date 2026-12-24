@@ -60,12 +60,12 @@ Before attempting to flash, you must identify:
 - **Retail Models**: Marketed as **H807pro**, **H806 / H807pro LED**, or **MF800B / MF800B-E**.
 - **Specs**: MSM8916, 512MB RAM, 4GB eMMC, 1.44" Color TFT LCD (ST7735S or NV3023A), 2100–3000mAh battery, **USB Type-C port**.
 - **Status**: **Fully Supported**.
-- **Guide**: [JZ08C / H807pro Guide](/boards/jz08c/)
+- **Guide**: [JZ08C / H807pro Guide](/boards/jz08c/buying/)
 
 ### HM-MIFIB (Display & Battery)
 - **Silkscreen**: `HM-MIFIB-V18`, `HM-MIFIB-V13`, `HM-MIFIB-V12`, `HM_MIFIB_V10`
 - **Retail Models**: Marketed as **MF800B**, **MF800B-E**, or **MF968**.
-- **Specs**: MSM8916, 512MB RAM, 4GB eMMC, 1.44" Color TFT LCD (ST7735S / ILI9163), 2100–3000mAh battery, Micro-USB.
+- **Specs**: MSM8916, 512MB RAM, 4GB eMMC, 1.44" Color TFT LCD (ST7735S / ILI9163), 2100–3000mAh battery, Micro-USB or USB-C.
 - **Status**: **Fully Supported**.
 - **Guide**: [HM-MIFIB Guide](/boards/hm-mifib/buying/)
 

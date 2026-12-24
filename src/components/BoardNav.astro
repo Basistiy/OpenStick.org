@@ -46,6 +46,21 @@ const boardMeta: Record<
       },
     ],
   },
+  jz08c: {
+    name: 'JZ08C (H807pro)',
+    silkscreens: 'JZ08C_V50, JZ08C_V51',
+    ramStorage: '512MB RAM / 4GB eMMC + USB-C, LCD & Battery',
+    faq: [
+      {
+        q: 'How should I enter EDL mode when flashing OpenStick Debian onto a JZ08C board?',
+        a: 'Reboot directly to EDL mode from stock Android using adb reboot edl instead of the Fastboot pathway, then run the OpenStick 1-Click Installer and select the HM-MIFIB target.',
+      },
+      {
+        q: 'What are the hardware EDL recovery pins on the JZ08C_V51?',
+        a: 'Community testing confirmed the hardware EDL recovery pins on JZ08C_V51 are boot and ip8.',
+      },
+    ],
+  },
   'hm-mifib': {
     name: 'HM-MIFIB (MIFIB)',
     silkscreens: 'HM-MIFIB_V18',

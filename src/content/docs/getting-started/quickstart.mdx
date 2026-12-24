@@ -6,7 +6,7 @@ description: "Step-by-step OpenStick (Open Stick) tutorial: flash Debian Linux o
 import VideoEmbed from '../../../components/VideoEmbed.astro';
 import Flow from '../../../components/Flow.astro';
 
-Welcome to the **OpenStick** (also searched as **Open Stick**) community! This quick start guide walks you through transforming a stock Qualcomm Snapdragon 410 (**MSM8916**) 4G LTE USB modem (`UZ801`, `UFI001B`, `UFI001C`, `UFI003`, `HMUF02-V05`, `SP970`, or `HM-MIFIB`) into a full 64-bit **Debian GNU/Linux** computer and 4G router.
+Welcome to the **OpenStick** (also searched as **Open Stick**) community! This quick start guide walks you through transforming a stock Qualcomm Snapdragon 410 (**MSM8916**) 4G LTE USB modem (`UZ801`, `UFI001B`, `UFI001C`, `UFI003`, `HMUF02-V05`, `SP970`, `JZ08C`, or `HM-MIFIB`) into a full 64-bit **Debian GNU/Linux** computer and 4G router.
 
 :::caution[Golden Rule: Always Backup First!]
 Every physical modem has unique radio calibration partitions (`fsg`, `modemst1`, `modemst2`) that store your factory IMEI and cellular frequency calibrations. If you wipe these partitions without a backup, your modem will permanently lose cellular connectivity. **Never skip the backup step!**
@@ -74,7 +74,8 @@ Install the necessary developer tools on your host computer:
 Consult the dedicated guide for your specific hardware board to find exact test points, pinouts, and flashing steps:
 - **[UZ801 Flashing Guide](/boards/uz801/flashing/)**: For Yiming / Zhihe UZ801 dongles.
 - **[HMUF02 Flashing Guide](/boards/hmuf02/flashing/)**: For HMUF02 white-label sticks.
-- **[HM-MIFIB Flashing Guide](/boards/hm-mifib/flashing/)**: For portable MiFi routers with color LCD screen & battery.
+- **[JZ08C / H807pro Flashing Guide](/boards/jz08c/flashing/)**: For USB-C portable MiFi routers with color LCD screen & battery.
+- **[HM-MIFIB Flashing Guide](/boards/hm-mifib/flashing/)**: For portable MiFi routers with color LCD screen & battery (Micro-USB or USB-C).
 - **[UFI001B / UFI001C Flashing Guide](/boards/ufi001/flashing/)**: For reference OpenStick wingles.
 - **[UFI003 Flashing Guide](/boards/ufi003/flashing/)**: For UFI003 boards featuring an onboard EDL recovery button.
 - **[SP970 Flashing Guide](/boards/sp970/flashing/)**: For SP970 V3 / V10 dongles.

@@ -1,0 +1,38 @@
+---
+title: "JZ08C Pinouts: LCD Screen SPI Wiring & EDL Test Points"
+description: "PCB layout, BLSP1 QUP4 SPI color LCD device tree wiring, and EDL recovery pins for JZ08C (JZ08C_V50, JZ08C_V51, H807pro) Qualcomm MSM8916 routers."
+---
+
+The **JZ08C** places all chips on one side of the PCB, with the GPIO, reset pins, and display pins on the other side.
+
+---
+
+## SPI Color LCD Device Tree Wiring
+
+From stock Android kernel device tree analysis conducted by community member *Marc Khuong*, the SPI LCD on the `JZ08C_V50` is wired as follows:
+
+| Signal | SoC GPIO | Controller / Device Tree Details |
+| :--- | :--- | :--- |
+| **SPI MOSI / SDA** | **GPIO 12** | Bidirectional serial data line |
+| **SPI MISO** | **GPIO 13** | Listed in stock DT (typically unread on 3-wire panels) |
+| **SPI CS** | **GPIO 14** | Chip Select (Active Low) |
+| **SPI CLK** | **GPIO 15** | Serial Clock (SPI mode 0) |
+| **D/C (Data/Cmd)** | **GPIO 116** | High = Data, Low = Command |
+| **RESET** | **GPIO 118** | Hardware Reset (Active Low) |
+| **Backlight** | **PM8916 MPP4** | Managed via PMIC current sink (`lcd-bl`), not a standard GPIO |
+| **Bus Controller** | **BLSP1 QUP4** | Hardware SPI peripheral block (`spi@78b8000`) |
+
+:::note[Panel Controller Detection]
+Stock firmware supports two panel types and identifies the installed display at boot:
+1. **ST7735S** (`wx144`)
+2. **NV3023A** (`jz05`)
+:::
+
+---
+
+## EDL Recovery Pins (`9008` Mode)
+
+- On **`JZ08C_V51`**, community member *Gru* confirmed the hardware EDL recovery pins are **`boot`** and **`ip8`**.
+- When running stock Android with ADB access, you can also enter EDL mode in software via `adb reboot edl` (see the [JZ08C Flashing Guide](/boards/jz08c/flashing/)).
+
+Looking for `HM-MIFIB_V18` pinouts? See the [HM-MIFIB Pinouts Guide](/boards/hm-mifib/pinouts/).

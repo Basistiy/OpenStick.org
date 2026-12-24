@@ -5,6 +5,10 @@ description: How to flash lk2nd, Debian, and Linux on the HM-MIFIB portable rout
 
 Flashing the **HM-MIFIB** is very similar to standard OpenStick dongles, with the added benefit that `lk2nd` and Linux can initialize the onboard color LCD display and battery fuel gauge!
 
+:::caution[Flashing a JZ08C / H807pro (USB-C) Board?]
+Do **not** use the Fastboot pathway below on **`JZ08C`** boards (`JZ08C_V50`, `JZ08C_V51`, `H807pro`). Reboot directly to EDL mode via `adb reboot edl` and follow the [JZ08C Flashing Guide](/boards/jz08c/flashing/).
+:::
+
 ---
 
 ## Prerequisites

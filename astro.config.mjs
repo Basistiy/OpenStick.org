@@ -126,7 +126,10 @@ export default defineConfig({
         {
           label: 'JZ08C (Display & Battery)',
           items: [
-            { label: 'Overview, Pinouts & Buying', slug: 'boards/jz08c' },
+            { label: 'Buying Guide & Identification', slug: 'boards/jz08c/buying' },
+            { label: 'Pinouts & LCD Wiring', slug: 'boards/jz08c/pinouts' },
+            { label: 'Flashing & OS Guide', slug: 'boards/jz08c/flashing' },
+            { label: 'Known Problems & Quirks', slug: 'boards/jz08c/known-problems' },
           ],
         },
         {
