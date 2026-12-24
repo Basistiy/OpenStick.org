@@ -4,10 +4,20 @@ description: "Hardware identification, pinouts, and Linux installation guide for
 ---
 
 import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
+import VideoEmbed from '../../../components/VideoEmbed.astro';
 
 The **JZ08C** (frequently sold under the retail brand name **H807pro** or **H806 / H807pro LED**) is a modern, battery-powered portable 4G LTE MiFi router powered by the Qualcomm Snapdragon 410 (MSM8916). 
 
 It is closely related to the HM-MIFIB family but features significant modern upgrades: a **USB Type-C port** (replacing legacy Micro-USB), updated power circuitry, and a 1.44-inch color SPI status display.
+
+### Video Overview
+
+<VideoEmbed
+  platform="youtube"
+  id="wkS_FfYIELk"
+  aspect="9:16"
+  title="JZ08C / H807pro Overview"
+/>
 
 ---
 
@@ -89,3 +99,13 @@ Community members report that the standard OpenStick 1-Click installer works wel
    * Select the **HM-MIFIB** board target in the OpenStick installer.
 3. **Display Status**:
    * Standard OpenStick Debian boots and runs reliably. A custom devicetree or LCD driver configuration using the GPIO mappings above is required to initialize the framebuffer on the color screen.
+
+---
+
+## Where to Buy
+
+| Platform | Listing Link | Notes |
+| :--- | :--- | :--- |
+| **AliExpress** | [JZ08C 4G MiFi Router](https://www.aliexpress.com/item/1005007205785638.html) | Community-submitted listing |
+
+For additional community-verified listings (including Allegro and Shopee), see the [HM-MIFIB Buying Guide](/boards/hm-mifib/buying/).
